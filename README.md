@@ -2,6 +2,8 @@
 
 A dynamic, fully responsive web application designed for exploring and discovering movies and web shows in real time. Built from scratch using modern React patterns, the app integrates with The Movie Database (TMDB) API to deliver an immersive, cinematic browsing experience.
 
+Live: https://cine-scout.netlify.app/
+
 ---
 
 ## 🚀 Key Features
